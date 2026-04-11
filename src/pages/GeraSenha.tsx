@@ -30,7 +30,8 @@ function GeraSenha() {
 
     return (
         <>
-            <Header />
+            <Header 
+                btnVoltar={true} />
 
             <main className="
                  flex 

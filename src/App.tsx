@@ -31,7 +31,8 @@ function App() {
 
   return (
     <>
-      <Header />
+      <Header 
+        btnVoltar={false} />
 
       <main className="
                   flex 

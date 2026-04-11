@@ -1,13 +1,15 @@
-function Header() {
+function Header(props: { btnVoltar: boolean}) {
     return (
         <header className="
-            px-3
-            py-1
-            text-center
-            text-3xl
-            font-bold
+            relative
+            py-1 px-3
+            text-3xl font-bold text-center
             bg-white
             border">
+
+            <a href="/" className={props.btnVoltar ? "absolute left-5" : "hidden"}>
+                Voltar
+            </a>
             
             <a href="/"> 
                 Gerador de dados    

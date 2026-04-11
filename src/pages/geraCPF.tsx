@@ -14,7 +14,8 @@ function GeraCPF() {
 
     return (
         <>
-            <Header />
+            <Header 
+                btnVoltar={true} />
 
             <main className="
                   flex 
