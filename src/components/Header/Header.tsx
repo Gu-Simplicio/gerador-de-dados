@@ -1,3 +1,5 @@
+import HeaderDropdown from "./HeaderDropdown";
+
 function Header(props: { btnVoltar: boolean}) {
     return (
         <header className="
@@ -15,6 +17,7 @@ function Header(props: { btnVoltar: boolean}) {
                 Gerador de dados    
             </a>
             
+            <HeaderDropdown />
         </header>
     )
 }
