@@ -1,1 +1,36 @@
 @import 'tailwindcss';
+
+@theme {
+    --color-cor1: var(--cor1); /* COR P/BACKGROUND */
+    --color-cor2: var(--cor2); /* COR +ESCURA  */
+    --color-cor3: var(--cor3); /* COR +CLARA  */
+    --color-cor4: var(--cor4); /* */
+    --color-cor5: var(--cor5); /* */
+}
+
+/* tema padrão (light) */
+:root {
+    --cor1: #fff;
+    --cor2: #010101;
+    --cor3: #4d4d4d;
+    --cor4: #fb2b2b;
+    --cor5: #3bbae4;
+}
+
+/* tema dark */
+[data-theme='dark'] {
+    --cor1: #010101;
+    --cor2: #4d4d4d;    
+    --cor3: #ffffff;    
+    --cor4: #3bbae4;    
+    --cor5: #fb2b2b;    
+}
+
+/* REMOVE O INDICADOR DE TYPE NUMBER DO INPUT */
+@layer base {
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+}
