@@ -6,8 +6,8 @@ function Header(props: { btnVoltar: boolean}) {
             relative
             py-1 px-3
             text-3xl font-bold text-center
-            bg-white
-            border">
+            bg-cor1
+            border-b border-cor2">
 
             <a href="/" className={props.btnVoltar ? "absolute left-5" : "hidden"}>
                 Voltar
