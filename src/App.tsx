@@ -35,9 +35,8 @@ function App() {
         btnVoltar={false} />
 
       <main className="
-                  flex 
+                  flex flex-col
                   gap-5
-                  flex-wrap
                   items-center
                   justify-center
                   mt-10">
