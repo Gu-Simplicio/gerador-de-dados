@@ -55,12 +55,12 @@ function GeraSenha() {
                             type="number" 
                             id="inQntdCark"
                             placeholder="O padrão será 5"
-                            className="border-1 border-red-600 rounded" 
+                            className="border-1 border-cor4 rounded" 
                             onInput={alteraQntd}/>
                     </label>
 
                     <div className="
-                            flex flex-col">
+                            flex flex-col fl">
                         { /* CARACTERES ESPECIAIS */ }
                         <label htmlFor="inCarEsp">
                             <input 
