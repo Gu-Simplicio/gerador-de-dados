@@ -34,15 +34,20 @@ function InputGera(props: InputData){
                     h-full
                     pl-3
                     border-1
-                    border-red-600"/>
+                    border-cor4
+                    rounded-l-lg
+                    shadow-cor4
+                    shadow-[0px_1px_10px_#000]"/>
             <button className="
                 h-full
                 pl-1 pr-2
-                font-bold text-lg text-white
+                font-bold text-lg text-cor1
                 cursor-pointer
                 rounded-r-lg
                 opacity-75
-                bg-red-600
+                bg-cor4
+                shadow-cor4
+                shadow-[0px_1px_10px_#000]
                 
                 duration-150
                 ease-in-out

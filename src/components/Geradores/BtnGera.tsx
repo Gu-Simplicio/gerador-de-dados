@@ -5,7 +5,7 @@ function BtnGera( props: { funcao: Function } ) {
                             text-xl font-bold text-cor1
                             rounded-full
                             cursor-pointer
-                            bg-red-600
+                            bg-cor4
 
                             duration-150
                             ease-in-out
