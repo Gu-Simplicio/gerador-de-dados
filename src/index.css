@@ -20,8 +20,8 @@
 /* tema dark */
 [data-theme='dark'] {
     --cor1: #010101;
-    --cor2: #4d4d4d;    
-    --cor3: #ffffff;    
+    --cor2: #ffffff;    
+    --cor3: #4d4d4d;    
     --cor4: #3bbae4;    
     --cor5: #fb2b2b;    
 }
